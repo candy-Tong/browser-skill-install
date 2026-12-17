@@ -1,0 +1,30 @@
+{
+  "name": "bsk",
+  "version": "0.6.0",
+  "tag": "cli-v0.6.0",
+  "released_at": "2026-11-30T06:59:41.197Z",
+  "release_url": "https://github.com/Tencent/BrowserSkill/releases/tag/cli-v0.6.0",
+  "install_sh": "https://raw.githubusercontent.com/Tencent/BrowserSkill/main/install.sh",
+  "assets": {
+    "darwin-arm64": {
+      "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/bsk-v0.6.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "e79ccbf61ba91bc430418938435026d6c18a27386b202d717a42084ddd5d8828"
+    },
+    "darwin-x64": {
+      "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/bsk-v0.6.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "ffc4b1108a81048d8779900b7915e1235b495366babf2fe73c100eebd5b3201d"
+    },
+    "linux-x64": {
+      "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/bsk-v0.6.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "59a4ead3ef8ec6e9239a71dd2afc5dd8c8f6a455e08881d78f28778be3ecedb7"
+    },
+    "linux-arm64": {
+      "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/bsk-v0.6.0-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "4466b7f663fcb68309422d3f3b401e6e615108a2893558eb3b1deefb0435029d"
+    },
+    "windows-x64": {
+      "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/bsk-v0.6.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "0eced2d87fc33a9abb072544eb983d5155f6ab3a81bcd78c10f3ad07bf0d4541"
+    }
+  }
+}

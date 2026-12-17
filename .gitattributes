@@ -1,0 +1,7 @@
+# Preserve exact upstream bytes and SHA-256 digests across Git clients.
+* -text
+*.tar.gz binary
+*.zip binary
+*.png binary
+extensions/** linguist-vendored
+cli/** linguist-vendored

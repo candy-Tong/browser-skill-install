@@ -1,0 +1,182 @@
+{
+  "upstream": "https://github.com/Tencent/BrowserSkill",
+  "checked_on": "2026-12-17",
+  "default_version": "0.7.0",
+  "skill_source": "https://github.com/Tencent/BrowserSkill/tree/1c203d1fda0b548b2306513f5474090ef752a7b4/crates/bsk-cli/skill",
+  "releases": [
+    {
+      "tag": "ext-v0.7.0",
+      "url": "https://github.com/Tencent/BrowserSkill/releases/tag/ext-v0.7.0",
+      "published_at": "2026-12-14T11:56:58Z",
+      "assets": [
+        {
+          "path": "extensions/0.7.0/browser-skill-extension-v0.7.0-chrome.zip",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/ext-v0.7.0/browser-skill-extension-v0.7.0-chrome.zip",
+          "sha256": "81370232373d9c2860db52e13e71dc0cb3020d7d39bde91265245658cadb2c0e",
+          "bytes": 1323606
+        },
+        {
+          "path": "extensions/0.7.0/browser-skill-extension-v0.7.0-firefox.zip",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/ext-v0.7.0/browser-skill-extension-v0.7.0-firefox.zip",
+          "sha256": "f19eadaf86a1127c234d9d25877cf319045bc60407ae005dc560470b897f989e",
+          "bytes": 1380998
+        }
+      ]
+    },
+    {
+      "tag": "cli-v0.7.0",
+      "url": "https://github.com/Tencent/BrowserSkill/releases/tag/cli-v0.7.0",
+      "published_at": "2026-12-14T13:37:49Z",
+      "assets": [
+        {
+          "path": "cli/0.7.0/bsk-v0.7.0-aarch64-apple-darwin.tar.gz",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.7.0/bsk-v0.7.0-aarch64-apple-darwin.tar.gz",
+          "sha256": "6d96af1f7af99b008fcc54a49ce2e53ea4d353502eadcedd64272789d568ac07",
+          "bytes": 8646820
+        },
+        {
+          "path": "cli/0.7.0/bsk-v0.7.0-aarch64-unknown-linux-musl.tar.gz",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.7.0/bsk-v0.7.0-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "aa8effd82ebd348a1341b867c77784c98e1a704154769bfc0c1ee31919d04ada",
+          "bytes": 8914201
+        },
+        {
+          "path": "cli/0.7.0/bsk-v0.7.0-x86_64-apple-darwin.tar.gz",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.7.0/bsk-v0.7.0-x86_64-apple-darwin.tar.gz",
+          "sha256": "a658edeb8a2869af66757aa550d6acab9929c2c6ac517999d6b65e516cb4646e",
+          "bytes": 9593393
+        },
+        {
+          "path": "cli/0.7.0/bsk-v0.7.0-x86_64-pc-windows-msvc.zip",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.7.0/bsk-v0.7.0-x86_64-pc-windows-msvc.zip",
+          "sha256": "5ca15c72e9bd797e2e548a25bbe3ff475cadc4a6eaee46a0eb5360bfc961c249",
+          "bytes": 10656451
+        },
+        {
+          "path": "cli/0.7.0/bsk-v0.7.0-x86_64-unknown-linux-musl.tar.gz",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.7.0/bsk-v0.7.0-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "e92f186d2d7ae8948e595e6e48fc5e5f526580c95554339848b7f80209ec8844",
+          "bytes": 9689463
+        },
+        {
+          "path": "cli/0.7.0/version.json",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.7.0/version.json",
+          "sha256": "c7fe81cccc880e3907d26f2f5953ce54a5d4264a592f08ac0a438f25e20c86b1",
+          "bytes": 1484
+        }
+      ]
+    },
+    {
+      "tag": "ext-v0.6.0",
+      "url": "https://github.com/Tencent/BrowserSkill/releases/tag/ext-v0.6.0",
+      "published_at": "2026-11-30T06:49:23Z",
+      "assets": [
+        {
+          "path": "extensions/0.6.0/browser-skill-extension-v0.6.0-chrome.zip",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/ext-v0.6.0/browser-skill-extension-v0.6.0-chrome.zip",
+          "sha256": "9013b8b58b32d936c9b25ca7a002fa98d68be4f3b9690983c373aceb5dcc6d9e",
+          "bytes": 1285365
+        }
+      ]
+    },
+    {
+      "tag": "cli-v0.6.0",
+      "url": "https://github.com/Tencent/BrowserSkill/releases/tag/cli-v0.6.0",
+      "published_at": "2026-11-30T06:59:56Z",
+      "assets": [
+        {
+          "path": "cli/0.6.0/bsk-v0.6.0-aarch64-apple-darwin.tar.gz",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/bsk-v0.6.0-aarch64-apple-darwin.tar.gz",
+          "sha256": "e79ccbf61ba91bc430418938435026d6c18a27386b202d717a42084ddd5d8828",
+          "bytes": 8088865
+        },
+        {
+          "path": "cli/0.6.0/bsk-v0.6.0-aarch64-unknown-linux-musl.tar.gz",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/bsk-v0.6.0-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "4466b7f663fcb68309422d3f3b401e6e615108a2893558eb3b1deefb0435029d",
+          "bytes": 8351242
+        },
+        {
+          "path": "cli/0.6.0/bsk-v0.6.0-x86_64-apple-darwin.tar.gz",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/bsk-v0.6.0-x86_64-apple-darwin.tar.gz",
+          "sha256": "ffc4b1108a81048d8779900b7915e1235b495366babf2fe73c100eebd5b3201d",
+          "bytes": 8962912
+        },
+        {
+          "path": "cli/0.6.0/bsk-v0.6.0-x86_64-pc-windows-msvc.zip",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/bsk-v0.6.0-x86_64-pc-windows-msvc.zip",
+          "sha256": "0eced2d87fc33a9abb072544eb983d5155f6ab3a81bcd78c10f3ad07bf0d4541",
+          "bytes": 9890708
+        },
+        {
+          "path": "cli/0.6.0/bsk-v0.6.0-x86_64-unknown-linux-musl.tar.gz",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/bsk-v0.6.0-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "59a4ead3ef8ec6e9239a71dd2afc5dd8c8f6a455e08881d78f28778be3ecedb7",
+          "bytes": 9142075
+        },
+        {
+          "path": "cli/0.6.0/version.json",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/version.json",
+          "sha256": "be9e683f239b93313054168c43a2760cc149e01811e9e9e8e1fcc286ebd07ecf",
+          "bytes": 1484
+        }
+      ]
+    },
+    {
+      "tag": "ext-v0.5.0",
+      "url": "https://github.com/Tencent/BrowserSkill/releases/tag/ext-v0.5.0",
+      "published_at": "2026-11-12T16:08:16Z",
+      "assets": [
+        {
+          "path": "extensions/0.5.0/browser-skill-extension-v0.5.0-chrome.zip",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/ext-v0.5.0/browser-skill-extension-v0.5.0-chrome.zip",
+          "sha256": "4de785b340e401de855448410be3b7bad5e685a9e5128c0bd4ec4edeba5c9fc9",
+          "bytes": 1280007
+        }
+      ]
+    },
+    {
+      "tag": "cli-v0.5.0",
+      "url": "https://github.com/Tencent/BrowserSkill/releases/tag/cli-v0.5.0",
+      "published_at": "2026-11-12T16:20:25Z",
+      "assets": [
+        {
+          "path": "cli/0.5.0/bsk-v0.5.0-aarch64-apple-darwin.tar.gz",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.5.0/bsk-v0.5.0-aarch64-apple-darwin.tar.gz",
+          "sha256": "a16b66ab9d3629045d663f645fd2c2b8f544116ac3cc9efb94b34867fcfe1756",
+          "bytes": 7432887
+        },
+        {
+          "path": "cli/0.5.0/bsk-v0.5.0-aarch64-unknown-linux-musl.tar.gz",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.5.0/bsk-v0.5.0-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "7db0665a2bdc0c9287f8806ab572a257ffcfb849e27291b1140bd46e21a6a34a",
+          "bytes": 7652784
+        },
+        {
+          "path": "cli/0.5.0/bsk-v0.5.0-x86_64-apple-darwin.tar.gz",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.5.0/bsk-v0.5.0-x86_64-apple-darwin.tar.gz",
+          "sha256": "9f278376741f2972a13014463bdf64504ba093877364a4c1202ceee3cbde4756",
+          "bytes": 8325147
+        },
+        {
+          "path": "cli/0.5.0/bsk-v0.5.0-x86_64-pc-windows-msvc.zip",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.5.0/bsk-v0.5.0-x86_64-pc-windows-msvc.zip",
+          "sha256": "1bba7cd6d771df48485c396b8d5f1e06f9bc93cd648b0552013c30f90aeaaa40",
+          "bytes": 9017258
+        },
+        {
+          "path": "cli/0.5.0/bsk-v0.5.0-x86_64-unknown-linux-musl.tar.gz",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.5.0/bsk-v0.5.0-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "4e4f14183511f8d03487cad93549c9db8ea10360ac01a9aa35876b184bc3ea07",
+          "bytes": 8404277
+        },
+        {
+          "path": "cli/0.5.0/version.json",
+          "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.5.0/version.json",
+          "sha256": "1fb076729c04aa93d4a1fcf10f5b6565d7a6e3025df1dd55d419c275d6b1fc3d",
+          "bytes": 1484
+        }
+      ]
+    }
+  ]
+}
